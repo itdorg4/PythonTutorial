@@ -106,3 +106,58 @@ data2 = 10
 # print(f"compriasion 'operator not equal to' of data1 ({data1}) and  data2 ({data2}) is {cmp_out}")
 # print(f"'operator greater' of data1 ({data1}) >  data2 ({data2}) is {cmp_out}")
 # print(f"'operator lesser' of data1 ({data1}) <  data2 ({data2}) is {cmp_out}")
+
+
+
+# Logical operators => and or not
+# num1 = 21
+# num2 = 20
+# num3 = 18
+
+# isItRaining = True
+# isItTooHot  = True
+
+
+# # print("Is num1 is greatest of all the three ?", num1 > num2 and num1 > num3)
+
+
+# print(not(isItRaining))
+
+# a = [1, 2, 56, 78]
+
+# b = [1, 2, 56, 78] 
+
+# c = a
+
+
+# print(a, id(a))
+
+# print(b, id(b))
+
+# print(c, id(c))
+
+
+
+# print(a == b, a is b)
+
+# print(a == c, a is not c)
+
+# a is not c
+
+# not (a is c)
+
+
+# print('a' in "india")
+
+
+
+south_states = ['KA', "KE", "TE", 'AP', "TN"]
+
+data = """Top headlines for Thursday, November 19, 2026, cover weather alerts in eastern India, shifting alliances ahead of Uttar Pradesh's 2027 polls, Middle East tensions, and a major AI IPO."""
+
+print('warning' not in data)
+
+
+is not 
+
+not in
