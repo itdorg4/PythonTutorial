@@ -298,31 +298,259 @@ data = 123, 456, 789
 
 # print(out)
 
-def add(a, b):
-    print(f"The sum of a and b is = {a+b}")
+# def add(a, b):
+#     print(f"The sum of a and b is = {a+b}")
 
-def sub(a, b):
-    print(f"The sum of a and b is = {a-b}")
+# def sub(a, b):
+#     print(f"The sum of a and b is = {a-b}")
 
-def mul(a, b):
-    print(f"The multiplication of a and b is = {a*b}")
-
-
-
-def maths():
-        operation = input("Enter the operation you want perform \n  1. Addition \n  2. Subtraction \n  3. Multiplication \n \n ")
-        if operation == "1":
-            return add
-        elif operation == "2":
-            return sub
-        elif operation == "3":
-            return mul
-        else:
-            print("Enter a valid option!")
-            return print
+# def mul(a, b):
+#     print(f"The multiplication of a and b is = {a*b}")
 
 
-out = maths()
+
+# def maths():
+#         operation = input("Enter the operation you want perform \n  1. Addition \n  2. Subtraction \n  3. Multiplication \n \n ")
+#         if operation == "1":
+#             return add
+#         elif operation == "2":
+#             return sub
+#         elif operation == "3":
+#             return mul
+#         else:
+#             print("Enter a valid option!")
+#             return print
 
 
-out(20, 30)
+# out = maths()
+
+
+# out(20, 30)
+
+
+
+
+
+#L E G B
+
+counter = 0
+
+
+
+# def incCounter():
+#     global counter
+#     counter = counter + 1
+
+
+
+
+
+
+# def decCounter():
+#     global counter
+#     counter = counter - 1
+
+
+
+# incCounter()
+# incCounter()
+# incCounter()
+# incCounter()
+
+# decCounter()
+
+
+# counter += 30
+
+# print(counter)
+
+
+
+
+
+
+# scope = "GLOBAL"
+
+# def outer():
+#     global scope
+#     scope = "ENCLOSING"
+#     def inner():
+#         scope = "LOCAL"
+#         print("This is inner function L ==>", scope)
+
+#     inner()
+#     print("This is enclosing function E ==>", scope)
+
+
+# outer()
+
+# print("This is global function  G ==>", scope)
+
+
+
+
+# def function1():
+#     def function2():
+#         def function3():
+#             print("This is nested function")
+
+#         return function3
+
+#     return function2
+
+
+# out_f1 = function1()
+
+# out_f2 = out_f1()
+
+
+# out_f2()
+
+# function1()()()
+
+
+
+
+
+
+
+#recusrsion
+
+#factorial
+
+
+
+# def factorial(num):
+#     if num <= 1:
+#         return 1
+
+#     return num * factorial(num-1)
+
+
+# out = factorial(1)
+
+
+
+
+# print (out)
+
+
+
+
+
+
+# def make_counter():
+#     count = 0
+#     def inc():
+#         nonlocal count
+#         count += 1
+
+#         return count
+
+#     return inc
+
+
+
+
+# c = make_counter()
+
+
+# print(c())
+# print(c())
+# print(c())
+# print(c())
+
+
+
+def multiplier(num1):
+    def inner(num2):
+        return num2 * num1
+
+    return inner
+
+
+
+
+#double
+
+dobler = multiplier(2)
+tripler = multiplier(3)
+
+tripler(10)
+
+
+
+
+# for num in range(1, 6):
+#     print(f"the doubler output of {num} is {dobler(num)}")
+#     print(f"the tripller output of {num} is {tripler(num)} \n\n")
+
+
+# Closure
+#     Its a function that remombers the the variables from the scope it was created
+#     and kepp using thme even afte rthe execution of the outer scope
+
+
+
+# inner function function can remember the outer function's input even after the 
+# outer function has finished its execution
+
+
+# print(dobler)
+# print(tripler)
+
+
+
+# x = lambda num: num ** 2
+
+
+
+
+# add = lambda a, b, c : a + b + c
+
+
+# print(add(1, 2, 3))
+
+
+def muliplier(num1):
+    return lambda num2: num2 * num1
+
+
+
+
+
+
+
+
+# double = muliplier(2)
+
+# into10 = muliplier(10) 
+
+# print(into10(9))
+
+
+
+# # sequece ==> for
+
+# # while ==> embedded system 
+
+
+
+# count = 0
+
+
+# while count != 3 :
+#     x = input("Enter a number")
+
+
+
+# for i in range(2, 11, 2):
+#     print(i)
+
+# num = 1
+# while num <= 10:
+
+#     if num % 2 == 0:
+#         print(num)
+
+#     num += 1
