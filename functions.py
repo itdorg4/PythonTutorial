@@ -462,21 +462,21 @@ counter = 0
 
 
 
-def multiplier(num1):
-    def inner(num2):
-        return num2 * num1
+# def multiplier(num1):
+#     def inner(num2):
+#         return num2 * num1
 
-    return inner
-
-
+#     return inner
 
 
-#double
 
-dobler = multiplier(2)
-tripler = multiplier(3)
 
-tripler(10)
+# #double
+
+# dobler = multiplier(2)
+# tripler = multiplier(3)
+
+# tripler(10)
 
 
 
@@ -512,12 +512,8 @@ tripler(10)
 # print(add(1, 2, 3))
 
 
-def muliplier(num1):
-    return lambda num2: num2 * num1
-
-
-
-
+# def muliplier(num1):
+#     return lambda num2: num2 * num1
 
 
 
@@ -554,3 +550,226 @@ def muliplier(num1):
 #         print(num)
 
 #     num += 1
+
+
+
+# map
+# filter
+# reduce
+
+
+
+def func(num):
+    return num * 2
+
+# numbers = [2, 4, 5, 8]
+
+# out = list(map(lambda x: x ** 3, numbers))
+
+# print(out)
+
+
+
+
+
+# numbers = list(range(1, 101))
+
+# print("Input ==>", numbers)
+
+# out = list(filter(lambda x: x % 3 == 0, numbers))
+
+# print("\n\nout ==>", out)
+
+
+
+# numbers = [True, False, 111, [1, 2, 3], 0, None, {1, 2}]
+
+# print("Input ==>", numbers)
+
+# out = list(filter(lambda x: not x, numbers))
+
+# print("\n\nout ==>", out)
+
+
+#reduce
+
+# from functools import reduce
+
+
+
+# numbers = [2, 4, 5, 8]
+
+
+# out = reduce(lambda total, num: total + num, numbers, 2000)
+
+
+# print(out)
+
+# # sum = 1000
+# # for i in numbers:
+# #     sum = sum + i
+
+
+
+# from functools import reduce
+
+
+# inp = [1, 2, 3, 4, 5, 6, 7, 8]
+
+# squres = map(lambda num: num ** 2, inp)
+# evens  = filter(lambda num: num % 2 ==0, inp)
+# total  = reduce(lambda acc, num: acc - num, inp, 1000)
+
+
+# print("Map ==> ", list(squres))
+# print("Filter ==> ", list(evens))
+# print("Reduce ==> ", total)
+
+
+# inp = [1, 2, 3, 4, 5, 6, 7, 8]
+
+# squres = [i ** 2 for i in inp] 
+
+# evens = [i for i in inp if i % 2 == 0]
+
+
+# print(squres)
+
+# print(evens)
+
+
+
+
+# nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# sum = 0
+# for i in nums:
+#     sum = sum + i
+
+# print(sum)
+
+# total_sum = (10 / 2) * (2 * 1 + (10 - 1) * 1)
+
+
+# print(total_sum)
+
+
+# Decorators
+
+
+
+
+
+# def decorator(func):
+#     def wrapper():
+#         if loogedin:
+#         func()
+#         print("*******************************\n")
+
+#     return wrapper
+
+
+
+
+
+# def greet():
+#         if loogedin:
+#     print("Good Morning!!")
+
+
+# def add():
+#         if loogedin:
+#     print("This addition function")
+#     print("The output of numbers 2 + 3 is 5")
+
+
+
+# out = decorator(greet)
+
+# out()
+
+logged_in = True
+
+
+# def checkLogin(func):
+#     def wrapper():
+#         if logged_in:
+#             func()
+#         else:
+#             print("Please login to conitnue...")
+
+#     return wrapper
+
+
+# @checkLogin
+# def profile():
+#     print("This is profile page")
+
+
+# @checkLogin
+# def wishlist():
+#     print("This is wishlist page")
+
+
+
+
+# @checkLogin
+# def orders():
+#     print("This is orders page")
+
+
+
+
+# @checkLogin
+# def cart():
+#     print("This is cart page")
+
+
+
+
+
+
+# profile()
+
+
+import time
+
+def timing(func):
+    def wrapper(*args, **kwrgs):
+
+        start_time = time.perf_counter()
+        something = func(*args, **kwrgs)
+        end_time = time.perf_counter()
+        total_time = end_time - start_time
+        print("Execution Time = ", total_time)
+
+
+        return something
+
+
+    return wrapper
+
+
+
+@timing
+def sum_numbers(n, m):
+    out = 0
+    for i in range(n):
+        out += i
+    return out
+
+
+@timing
+def wishlist():
+    print("This is wishlist page")
+
+
+print(sum_numbers(100000000))
+
+
+
+
+
+wishlist()
+
+
